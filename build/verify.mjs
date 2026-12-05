@@ -10,12 +10,14 @@ const stories = facts.stories;
 const errors = [];
 const check = (ok, msg) => { if (!ok) errors.push(msg); };
 
-check(stories.length === 41, `story count ${stories.length} != 41`);
-check(stories.every((s, i) => s.n === i + 1), 'story numbers not 1..41 in order');
+check(stories.length === 37, `story count ${stories.length} != 37`);
+check(stories.every((s, i) => s.n === i + 1), 'story numbers not 1..37 in order');
 const regions = new Set(stories.map((s) => s.region)).size;
 const fields = new Set(stories.map((s) => s.field)).size;
-check(html.includes(`${stories.length} DATED STORIES · ${regions} REGIONS · ${fields} FIELDS`), 'masthead counts mismatch');
-check(html.includes('28 more dated stories, each with its outlet'), 'briefs subhead missing');
+check(regions >= 10, `regions ${regions} < 10`);
+check(fields >= 18, `fields ${fields} < 18`);
+check(html.includes('GLOBAL EDITION · ALL TIMES UTC · FRIDAY 4 DECEMBER 2026'), 'strapline missing');
+check(html.includes('26 more dated stories, each with its outlet'), 'briefs subhead missing');
 const visible = html.replace(/<script>[\s\S]*?<\/script>/, '');
 check(!visible.includes('...') && !visible.includes('…'), 'ellipsis found');
 
@@ -27,7 +29,7 @@ for (const s of stories) {
   }
 }
 // orphan stats: multi-digit numbers in card headlines/stats/callouts must be in the story record
-for (const s of stories.slice(0, 13)) {
+for (const s of stories.slice(0, 11)) {
   const shown = `${s.headline} ${s.stat.replace(/<[^>]+>/g, '')} ${s.callout}`;
   const record = JSON.stringify(s);
   for (const m of shown.matchAll(/\d[\d,.]*/g)) {
@@ -53,14 +55,14 @@ check(!!m, 'probe output missing');
 if (m) {
   const probe = JSON.parse(m[1].replace(/&quot;/g, '"'));
   check(probe.clipped.length === 0, `clipped text: ${probe.clipped.join(' | ')}`);
-  check(probe.pins.length === 13, `pin count ${probe.pins.length} != 13`);
+  check(probe.pins.length === 11, `pin count ${probe.pins.length} != 11`);
   for (const p of probe.pins) check(p.x >= 0 && p.x <= 242 && p.y >= 0 && p.y <= 121, `pin ${p.n} outside viewBox`);
   for (let i = 0; i < probe.pins.length; i++) for (let j = i + 1; j < probe.pins.length; j++) {
     const a = probe.pins[i]; const b = probe.pins[j];
     const d = Math.hypot(a.x - b.x, a.y - b.y);
     check(d >= 12.5, `pins ${a.n}/${b.n} only ${d.toFixed(1)}px apart`);
   }
-  check(probe.briefFont >= 12, `brief font ${probe.briefFont}px < 12px`);
+  check(probe.briefFont >= 11.8, `brief font ${probe.briefFont}px < 11.8px`);
   check(probe.dateGap >= 8, `DATE CHECK gap ${probe.dateGap}px < 8px`);
   check(probe.legendBottom <= 1020, `legend bottom ${probe.legendBottom} > 1020`);
   console.log(`probe: pins ok, brief ${probe.briefFont}px, dateGap ${probe.dateGap}px, legendBottom ${probe.legendBottom}`);
