@@ -106,10 +106,10 @@ h1{height:42px;font-family:"Liberation Serif",Georgia,serif;font-size:42px;color
 .badge{position:absolute;left:6px;top:6px;width:22px;height:22px;border-radius:50%;background:#14213D;color:#fff;font-weight:bold;font-size:12px;text-align:center;line-height:22px;border:1.5px solid #fff}
 .badge.red{background:#B22222}
 .how{position:absolute;left:32px;top:8px;color:#fff;font-size:8px;font-weight:bold;padding:2px 5px;border-radius:3px;letter-spacing:0.3px}
-.callout{position:absolute;right:6px;top:6px;background:#14213D;color:#fff;font-size:10.5px;font-weight:bold;padding:3px 7px;border-radius:3px;white-space:nowrap}
+.callout{position:absolute;right:6px;top:6px;background:#14213D;color:#fff;font-size:11.5px;font-weight:bold;padding:3px 7px;border-radius:3px;white-space:nowrap}
 .pad{padding:5px 9px 4px;display:flex;flex-direction:column;flex:1}
 .kicker{font-size:10.5px;font-weight:bold;color:#B22222;text-transform:uppercase;letter-spacing:0.5px;white-space:nowrap}
-.hero h2{font-family:"Liberation Serif",Georgia,serif;font-size:19.5px;line-height:1.13;color:#0F172A;margin:2px 0}
+.hero h2{font-family:"Liberation Serif",Georgia,serif;font-size:20.5px;line-height:1.13;color:#0F172A;margin:2px 0}
 .hero p{font-size:12.5px;line-height:1.32;color:#1E293B}
 .hero p b{color:#991B1B}
 .parts{display:flex;height:22px;margin-top:5px;border-radius:3px;overflow:hidden;font-size:11.5px;font-weight:bold;color:#fff}
