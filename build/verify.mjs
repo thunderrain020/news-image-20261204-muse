@@ -62,7 +62,7 @@ if (m) {
     const d = Math.hypot(a.x - b.x, a.y - b.y);
     check(d >= 12.5, `pins ${a.n}/${b.n} only ${d.toFixed(1)}px apart`);
   }
-  check(probe.briefFont >= 11.8, `brief font ${probe.briefFont}px < 11.8px`);
+  check(probe.briefFont >= 12.3, `brief font ${probe.briefFont}px < 12.3px`);
   check(probe.dateGap >= 8, `DATE CHECK gap ${probe.dateGap}px < 8px`);
   check(probe.legendBottom <= 1020, `legend bottom ${probe.legendBottom} > 1020`);
   console.log(`probe: pins ok, brief ${probe.briefFont}px, dateGap ${probe.dateGap}px, legendBottom ${probe.legendBottom}`);

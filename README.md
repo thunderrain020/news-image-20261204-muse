@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [Sum up 4 December's world news in one image](https://make.fun/competitions/news-image-20261204).
 
-A deterministic 1024x1024 editorial broadsheet of Friday 4 December 2026: 37 dated stories (3 heroes, 8 illustrated cards, 26 briefs) across 10 regions and 19 fields, each with its outlet and a HOW SURE honesty badge (OFFICIAL, CONFIRMED, REPORTED, CLAIM, FORECAST), a chronological UTC timeline, a Natural Earth world map pinning the top 11 stories, and a DATE CHECK box naming prominent adjacent-day stories left out.
+A deterministic 1024x1024 editorial broadsheet of Friday 4 December 2026: 37 dated stories (3 heroes, 8 illustrated cards, 26 briefs) across 11 regions and 20 fields, each with its outlet and a HOW SURE honesty badge (OFFICIAL, CONFIRMED, REPORTED, CLAIM, FORECAST), a chronological UTC timeline, a Natural Earth world map pinning the top 11 stories, and a DATE CHECK box naming prominent adjacent-day stories left out.
 
 ## How it works
 
